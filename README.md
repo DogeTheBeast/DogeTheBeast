@@ -14,7 +14,7 @@
 
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#2485](https://github.com/mbnuqw/sidebery/issues/2485) in [mbnuqw/sidebery](https://github.com/mbnuqw/sidebery)
+1. 🗣 Commented on [#29](https://github.com/claymorwan/nurpkgs/pull/29#issuecomment-7584362649) in [claymorwan/nurpkgs](https://github.com/claymorwan/nurpkgs)
 2. 🗣 Commented on [#132](https://github.com/JonnyHaystack/i3-resurrect/issues/132#issuecomment-4195768196) in [JonnyHaystack/i3-resurrect](https://github.com/JonnyHaystack/i3-resurrect)
 3. ❗ Opened issue [#221](https://github.com/MichaelAquilina/zsh-autoswitch-virtualenv/issues/221) in [MichaelAquilina/zsh-autoswitch-virtualenv](https://github.com/MichaelAquilina/zsh-autoswitch-virtualenv)
 4. 🗣 Commented on [#501136](https://github.com/NixOS/nixpkgs/pull/501136#issuecomment-4087858466) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
